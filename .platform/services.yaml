@@ -1,0 +1,7 @@
+db:
+    type: mysql:11.0
+    disk: 256
+
+elasticsearch:
+    type: elasticsearch:7.10
+    disk: 256
